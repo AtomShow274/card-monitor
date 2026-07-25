@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic
+apscheduler
+curl_cffi
+seleniumbase
